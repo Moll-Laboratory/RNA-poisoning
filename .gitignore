@@ -1,0 +1,13 @@
+# R session files
+.Rhistory
+.RData
+.Rproj.user/
+
+# Data and outputs are not tracked (download from GEO)
+data*/
+figures*/
+final-figures/
+logs/
+*.rds
+*.h5
+*.mtx.gz
