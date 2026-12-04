@@ -11,3 +11,6 @@ logs/
 *.rds
 *.h5
 *.mtx.gz
+
+# Local Claude Code notes
+CLAUDE.md
